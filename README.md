@@ -1,5 +1,22 @@
 # Bone Fracture Detection CNN
 
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white">
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white">
+  <img alt="Pillow" src="https://img.shields.io/badge/Pillow-3776AB?logo=python&logoColor=white">
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white">
+  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?logo=python&logoColor=white">
+  <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?logo=jupyter&logoColor=white">
+  <img alt="Google Colab" src="https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white">
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-CNN-6f42c1?logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white">
+  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white">
+</p>
+
 A healthcare-focused computer vision project that uses a convolutional neural network (CNN) to classify bone X-ray images as either fractured or normal. This project explores how deep learning can support medical image classification workflows and demonstrates the use of Python, TensorFlow/Keras, image preprocessing, CNN architecture design, and model evaluation.
 
 This project was developed as an ENGR-E 221 Intelligent Systems I mini project and reflects my broader interest in healthcare engineering, medical devices, and human-centered intelligent systems.
